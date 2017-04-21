@@ -1,5 +1,3 @@
-![](http://i65.tinypic.com/14m5m3o.png)
-
 The year is 1984 and computer scientists Robert Gaskins and Dennis Austin have set themselves a seemingly impossible task. 
  
 They are attempting to bring the old-fashioned projector slide into the 20thcentury by building a pioneering piece of software that allows users to present ideas from their computers. After a few false starts, the fledgling entrepreneurs are successful, and on the 20th April 1987, their opus goes sale. 
@@ -39,3 +37,5 @@ There may be opportunities for technologists to augment the software by creating
 Will PowerPoint remain a crucial resource in the future? Gaskins believes that it is likely there will be a “continuing need for what PowerPoint can do”. The inclusion of artificial intelligence in PowerPoint 365's 'Designer' feature shows that Microsoft remains committed to its future – but it will likely be the innovators – like [Glisser](https://www.glisser.com/)– who will keep PowerPoint truly relevant. These start-ups will anticipate market trends and give users the PowerPoint add-ons they want, before they know they want them.  
 
 In the midst of this new industrial revolution, where technology is disrupting everything - even itself - PowerPoint has shown that it will be able to keep adapting to the new landscape, now, and long into the future.
+
+![](http://i65.tinypic.com/14m5m3o.png)
